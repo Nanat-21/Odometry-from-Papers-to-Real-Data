@@ -1,0 +1,5 @@
+*.bag
+*.db3
+build/
+install/
+log/
